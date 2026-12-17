@@ -11,7 +11,7 @@
 3. Выберите набор настроек или измените пороги вручную. Нажмите `/` для поиска по русскому или английскому названию. Нажмите на метку в предпросмотре, чтобы увидеть сработавшее правило.
 4. Скачайте `.filter` под новым именем. В настройках игры откройте папку фильтров, поместите туда файл и выберите его в списке.
 
-Для переноса проекта сохраните копию HTML. Черновик в браузере может быть недоступен после смены устройства или очистки данных. Копия HTML содержит ваши настройки и загруженный фильтр.
+Для переноса проекта сохраните копию HTML. Копия HTML содержит ваши настройки и загруженный фильтр.
 
 ## Ограничения
 
@@ -28,7 +28,7 @@ A standalone Path of Exile 2 loot filter editor with Russian and English presets
 3. Choose a preset or adjust thresholds. Press `/` to search in either language. Click a preview label to inspect the matching rule.
 4. Download the result as a new `.filter` file. Open the filter folder from the game settings, put the file there and select it in the game.
 
-Save an HTML copy to transfer your settings and imported filter. Browser drafts can be lost when you clear local data.
+Save an HTML copy to transfer your settings and imported filter.
 
 Keep the original file and test the export in game. The preview uses samples and some third-party commands may be unsupported. Unique items sharing a base use the same rule. Built-in priorities reflect the build date.
 
